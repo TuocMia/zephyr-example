@@ -1,0 +1,62 @@
+cmake:
+  application:
+    configuration-dir: 'C:/Users/admin/zephyrproject/apps/pwm-led'
+    source-dir: 'C:/Users/admin/zephyrproject/apps/pwm-led'
+  board:
+    name: 'stm32_min_dev'
+    path:
+     - 'C:/Users/admin/zephyrproject/external/zephyr/boards/others/stm32_min_dev'
+    qualifiers: 'stm32f103xb'
+    revision: 'blue'
+  devicetree:
+    bindings-dirs:
+     - 'C:/Users/admin/zephyrproject/external/zephyr/dts/bindings'
+    files:
+     - 'C:/Users/admin/zephyrproject/external/zephyr/boards/others/stm32_min_dev/stm32_min_dev.dts'
+     - 'C:/Users/admin/zephyrproject/external/zephyr/boards/others/stm32_min_dev/stm32_min_dev_stm32f103xb_blue.overlay'
+     - 'C:/Users/admin/zephyrproject/apps/pwm-led/boards/stm32_min_dev.overlay'
+    include-dirs:
+     - 'C:/Users/admin/zephyrproject/external/modules/hal/ambiq/dts'
+     - 'C:/Users/admin/zephyrproject/external/modules/hal/atmel/include'
+     - 'C:/Users/admin/zephyrproject/external/modules/hal/bouffalolab/include'
+     - 'C:/Users/admin/zephyrproject/external/modules/hal/bouffalolab/include/zephyr'
+     - 'C:/Users/admin/zephyrproject/external/modules/hal/gigadevice/include'
+     - 'C:/Users/admin/zephyrproject/external/modules/hal/microchip/include'
+     - 'C:/Users/admin/zephyrproject/external/modules/hal/microchip/dts'
+     - 'C:/Users/admin/zephyrproject/external/modules/hal/nuvoton/dts'
+     - 'C:/Users/admin/zephyrproject/external/modules/hal/nxp/dts'
+     - 'C:/Users/admin/zephyrproject/external/modules/hal/stm32/dts'
+     - 'C:/Users/admin/zephyrproject/external/modules/hal/ti/dts'
+     - 'C:/Users/admin/zephyrproject/external/zephyr/include'
+     - 'C:/Users/admin/zephyrproject/external/zephyr/include/zephyr'
+     - 'C:/Users/admin/zephyrproject/external/zephyr/dts/common'
+     - 'C:/Users/admin/zephyrproject/external/zephyr/dts/vendor'
+     - 'C:/Users/admin/zephyrproject/external/zephyr/dts/rx'
+     - 'C:/Users/admin/zephyrproject/external/zephyr/dts/x86'
+     - 'C:/Users/admin/zephyrproject/external/zephyr/dts/xtensa'
+     - 'C:/Users/admin/zephyrproject/external/zephyr/dts/sparc'
+     - 'C:/Users/admin/zephyrproject/external/zephyr/dts/riscv'
+     - 'C:/Users/admin/zephyrproject/external/zephyr/dts/posix'
+     - 'C:/Users/admin/zephyrproject/external/zephyr/dts/arm64'
+     - 'C:/Users/admin/zephyrproject/external/zephyr/dts/arm'
+     - 'C:/Users/admin/zephyrproject/external/zephyr/dts/arc'
+     - 'C:/Users/admin/zephyrproject/external/zephyr/dts'
+    user-files:
+     - 'C:/Users/admin/zephyrproject/apps/pwm-led/boards/stm32_min_dev.overlay'
+  kconfig:
+    files:
+     - 'C:/Users/admin/zephyrproject/external/zephyr/boards/others/stm32_min_dev/stm32_min_dev_defconfig'
+     - 'C:/Users/admin/zephyrproject/apps/pwm-led/prj.conf'
+    user-files:
+     - 'C:/Users/admin/zephyrproject/apps/pwm-led/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: 'C:/Users/admin/.zephyr_ide/toolchains/zephyr-sdk-0.17.0'
+  zephyr:
+    version: '4.2.0'
+    zephyr-base: 'C:/Users/admin/zephyrproject/external/zephyr'
+version: '0.1.0'
+west:
+  command: 'C:\Users\admin\zephyrproject\.venv\Scripts\west build -p -b stm32_min_dev'
+  topdir: 'C:\Users\admin\zephyrproject'
+  version: '1.4.0'

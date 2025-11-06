@@ -1,0 +1,37 @@
+empty_file.o: \
+ C:/Users/admin/zephyrproject/external/zephyr/misc/empty_file.c \
+ C:/Users/admin/zephyrproject/external/zephyr/boards/others/stm32_min_dev/stm32_min_dev.dts \
+ C:/Users/admin/zephyrproject/external/zephyr/dts/arm/st/f1/stm32f103X8.dtsi \
+ C:/Users/admin/zephyrproject/external/zephyr/dts/common/mem.h \
+ C:/Users/admin/zephyrproject/external/zephyr/dts/arm/st/f1/stm32f1.dtsi \
+ C:/Users/admin/zephyrproject/external/zephyr/dts/arm/armv7-m.dtsi \
+ C:/Users/admin/zephyrproject/external/zephyr/dts/common/skeleton.dtsi \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/dt-bindings/clock/stm32f1_clock.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/dt-bindings/clock/stm32_common_clocks.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/dt-bindings/i2c/i2c.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/dt-bindings/gpio/gpio.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/dt-bindings/pwm/pwm.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/dt-bindings/pwm/stm32_pwm.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/dt-bindings/dma/stm32_dma.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/dt-bindings/adc/stm32f1_adc.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/dt-bindings/adc/stm32_adc.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/dt-bindings/adc/adc.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/dt-bindings/dt-util.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/sys/util_macro.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/sys/util_internal.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/sys/util_loops.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/sys/util_listify.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/sys/util_internal_is_eq.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/sys/util_internal_util_inc.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/sys/util_internal_util_dec.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/sys/util_internal_util_x2.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/dt-bindings/reset/stm32f0_1_3_reset.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/dt-bindings/reset/stm32-common.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/dt-bindings/power/stm32_pwr.h \
+ C:/Users/admin/zephyrproject/external/zephyr/dts/common/freq.h \
+ C:/Users/admin/zephyrproject/external/modules/hal/stm32/dts/st/f1/stm32f103r(8-b)tx-pinctrl.dtsi \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/dt-bindings/pinctrl/stm32f1-pinctrl.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/dt-bindings/pinctrl/stm32-pinctrl-common.h \
+ C:/Users/admin/zephyrproject/external/zephyr/include/zephyr/dt-bindings/pinctrl/stm32f1-afio.h \
+ C:/Users/admin/zephyrproject/external/zephyr/boards/others/stm32_min_dev/stm32_min_dev_stm32f103xb_blue.overlay \
+ C:/Users/admin/zephyrproject/apps/pwm-led/boards/stm32_min_dev.overlay

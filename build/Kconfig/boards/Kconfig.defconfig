@@ -1,0 +1,2 @@
+# Load Zephyr board defconfig descriptions.
+osource "C:/Users/admin/zephyrproject/external/zephyr/boards/others/stm32_min_dev/Kconfig.defconfig"
