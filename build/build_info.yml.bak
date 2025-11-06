@@ -1,0 +1,4 @@
+west:
+  command: C:\Users\admin\zephyrproject\.venv\Scripts\west build -p always -b stm32_min_dev
+  topdir: C:\Users\admin\zephyrproject
+  version: 1.4.0
